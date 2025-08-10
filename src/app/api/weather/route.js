@@ -1,6 +1,6 @@
 import { NextResponse } from 'next/server'
 
-// Mock weather data - replace with real API calls
+
 const generateMockWeatherData = (location) => {
   const baseTemp = Math.floor(Math.random() * 30) + 5
   const conditions = ['clear', 'clouds', 'rain', 'snow']
@@ -40,9 +40,6 @@ export async function GET(request) {
   const location = searchParams.get('location') || 'New York'
   
   try {
-    // In a real app, you would call a weather API here
-    // const response = await fetch(`https://api.openweathermap.org/data/2.5/weather?q=${location}&appid=${process.env.OPENWEATHER_API_KEY}`)
-    // const data = await response.json()
     
     const mockData = generateMockWeatherData(location)
     

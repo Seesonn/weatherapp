@@ -3,7 +3,7 @@ import React, { useState, useEffect } from 'react';
 const BackgroundManager = ({ children }) => {
   const [imageLoaded, setImageLoaded] = useState(false);
 
-  // Single background configuration
+  
   const background = {
     url: 'https://images.unsplash.com/photo-1504608524841-42fe6f032b4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80',
     overlay: 'linear-gradient(135deg, rgba(102, 126, 234, 0.61) 0%, rgba(118, 75, 162, 0.34) 100%)',
